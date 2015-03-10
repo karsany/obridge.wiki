@@ -33,3 +33,5 @@
 6. compile the program and run the tests with
 
          mvn package
+
+7. for regenerating obridge classes in obridge-generator-test edit the jdbcUrl in `obridge-generator-test/obridge.xml`, then run `compile_and_generate.cmd`
