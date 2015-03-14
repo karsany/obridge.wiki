@@ -26,9 +26,9 @@
   * obridge-main\src\test\resources\datasource.properties.example
   * obridge-generator-test\src\test\resources\datasource.properties.example
 
-5. install the test packages with
+5. install the test packages with 
 
-  * obridge-generator-test\install_database.cmd
+  * obridge-generator-test\install_database.cmd **RUNNING THIS COMMAND DROPS ALL OBJECT FROM YOUR SCHEMA**
 
 6. compile the program and run the tests with
 
