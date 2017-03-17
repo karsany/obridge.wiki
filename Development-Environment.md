@@ -18,13 +18,13 @@
 
 3. create a copy of the following files without example extension. Set your database connection parameters in the copied files.
 
-  * obridge-generator-test\database_connection.cmd.example
-  * obridge-main\src\test\resources\datasource.properties.example
-  * obridge-generator-test\src\test\resources\datasource.properties.example
+    * obridge-generator-test\database_connection.cmd.example
+    * obridge-main\src\test\resources\datasource.properties.example
+    * obridge-generator-test\src\test\resources\datasource.properties.example
 
 4. install the test packages with 
 
-  * obridge-generator-test\install_database.cmd **RUNNING THIS COMMAND DROPS ALL OBJECT FROM YOUR SCHEMA**
+    * obridge-generator-test\install_database.cmd **RUNNING THIS COMMAND DROPS ALL OBJECT FROM YOUR SCHEMA**
 
 5. compile the program and run the tests with
 
